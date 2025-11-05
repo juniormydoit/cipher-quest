@@ -28,6 +28,7 @@ contract CipherQuest is ZamaEthereumConfig {
     mapping(uint256 => Puzzle) public puzzles;
     
     // Mapping from player address to their progress
+    // Tracks solved puzzles and rewards for each player
     mapping(address => PlayerProgress) public playerProgress;
     
     // Mapping from (puzzleId, player) to verification result handle
