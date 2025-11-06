@@ -1,6 +1,6 @@
 {
   "name": "cipher-quest-backend",
-  "description": "Backend for CipherQuest FHEVM DApp",
+  "description": "Backend for CipherQuest - A fully homomorphic encryption puzzle game",
   "version": "0.1.0",
   "engines": {
     "node": ">=20",
