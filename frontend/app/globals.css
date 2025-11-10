@@ -3,6 +3,7 @@
 @tailwind utilities;
 
 @layer base {
+  /* Base styles for body element */
   body {
     margin: 0;
     padding: 0;
