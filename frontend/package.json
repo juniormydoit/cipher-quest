@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "license": "MIT",
+  "description": "Frontend for CipherQuest FHEVM puzzle game",
   "scripts": {
     "clean": "rimraf .next",
     "dev:mock": "npm run ishhrunning && npm run clean && npm run genabi && next dev --turbopack",
