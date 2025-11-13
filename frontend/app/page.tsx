@@ -4,6 +4,7 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-white">
       {/* Header Section */}
+      {/* Gradient background with shadow for visual depth */}
       <div className="bg-gradient-to-r from-blue-600 via-blue-700 to-black py-12 shadow-xl">
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center">
